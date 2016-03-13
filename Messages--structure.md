@@ -1,16 +1,9 @@
 ##Client/Server messages
-All server/client messages exchanged are in json format, and they must respect this format:
-
-object
-
-  action -> action to perform
-
-  data -> data to transmit
-
-  id -> id of source entity
-
-  type -> sensor type
-
+All server/client messages exchanged are in json format, and they must have this fields:
+  - action -> action to perform
+  - data -> data to pass
+  - id -> id of source entity
+  - type -> sensor type
 
 **Example 1:**
 
