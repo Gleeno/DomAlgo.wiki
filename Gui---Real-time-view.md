@@ -1,0 +1,1 @@
+![DomAlgo realtime view](https://www.lucidchart.com/publicSegments/view/4a3c1ba0-af41-4871-a0c1-a81d606501be/image.jpeg)
