@@ -25,5 +25,6 @@ Features:
 * Capable to execute Javascript
 * Internet connection
 Example: Smartphones, Laptop, PC, Tablet
+
 Hardware test: Nexus 5X, Lenovo t440s
 
