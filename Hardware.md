@@ -32,6 +32,7 @@ Hardware test: Nexus 5X
 * WiFi 802.11 b/g/n
 
 ## Synapsis module
-* 220/110V Li-on battery charger
-* Li-on 3.6V battery
+* 110/230 - 12V power supply
+* Li-ion 3.6V battery
+* Synapsis main board
 
