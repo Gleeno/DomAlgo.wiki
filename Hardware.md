@@ -2,16 +2,14 @@
 
 ## Design
 
-### Overview
-Hardware components needed are:
+### Components
 * Server device
 * Client devices
-* Synapse modules
-* Wifi/LAN router
+* Router
+* Synapsis modules
 
 
 #### Server device
-Main specification:
 * Processor: ARMv7 Quad Core
 * Connection: at least one WiFi card and one Lan card
 * Ram: 1GB RAM 
@@ -22,11 +20,18 @@ Hardware test: Udoo Quad Core
 
 
 #### Client Devices
-Features:
 * Chrome up to V52 or Firefox installed
 * Capable to execute Javascript
 * Internet connection
 Example: Smartphones, Laptop, PC, Tablet
 
 Hardware test: Nexus 5X
+
+### Router
+* LAN port
+* WiFi 802.11 b/g/n
+
+## Synapsis module
+* 220/110V Li-on battery charger
+* Li-on 3.6V battery
 
