@@ -1,6 +1,8 @@
-# Hardware design
+# Hardware
 
-## Overview
+## Design
+
+### Overview
 Hardware components needed are:
 
 * Server device
@@ -8,7 +10,7 @@ Hardware components needed are:
 * Synapse modules
 * Wifi/LAN router
 
-## Server device
+#### Server device
 Main specification:
 * Processor: ARMv7 Quad Core
 * Connection: at least one WiFi card and one Lan card
@@ -17,7 +19,7 @@ Main specification:
 Example: Raspberry Pi2, Udoo Quad, Banana PI
 Hardware test: Udoo Quad Core
 
-## Client Devices
+#### Client Devices
 Features:
 * Chrome up to V52 or Firefox installed
 * Capable to execute Javascript
@@ -25,4 +27,3 @@ Features:
 Example: Smartphones, Laptop, PC, Tablet
 Hardware test: Nexus 5X, Lenovo t440s
 
-##
