@@ -1,7 +1,4 @@
-# Hardware
-
-## Design
-
+## Hardware
 ### Components
 * Server device
 * Client devices
