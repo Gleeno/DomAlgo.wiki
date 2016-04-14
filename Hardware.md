@@ -17,6 +17,7 @@ Main specification:
 * Ram: 1GB RAM 
 * Operating System: ARM version of Linux Ubuntu/Ubuntu Minimal up to 14.04
 Example: Raspberry Pi2, Udoo Quad, Banana PI
+
 Hardware test: Udoo Quad Core
 
 
