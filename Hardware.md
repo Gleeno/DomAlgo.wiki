@@ -4,11 +4,11 @@
 
 ### Overview
 Hardware components needed are:
-
 * Server device
 * Client devices
 * Synapse modules
 * Wifi/LAN router
+
 
 #### Server device
 Main specification:
@@ -19,6 +19,7 @@ Main specification:
 Example: Raspberry Pi2, Udoo Quad, Banana PI
 Hardware test: Udoo Quad Core
 
+
 #### Client Devices
 Features:
 * Chrome up to V52 or Firefox installed
@@ -26,5 +27,5 @@ Features:
 * Internet connection
 Example: Smartphones, Laptop, PC, Tablet
 
-Hardware test: Nexus 5X, Lenovo t440s
+Hardware test: Nexus 5X
 
