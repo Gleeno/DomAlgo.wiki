@@ -4,6 +4,7 @@
 * Client devices
 * Router
 * Synapsis modules
+
 ## Server device
 * Processor: ARMv7 Quad Core
 * Connection: at least one WiFi card and one Lan card
@@ -12,6 +13,7 @@
 Example: Raspberry Pi2, Udoo Quad, Banana PI
 
 Hardware test: Udoo Quad Core
+
 ## Client Devices
 * Chrome up to V52 or Firefox installed
 * Capable to execute Javascript
@@ -22,6 +24,7 @@ Hardware test: Nexus 5X
 ## Router
 * LAN port
 * WiFi 802.11 b/g/n
+
 ## Synapsis module
 * 110/230 - 12V power supply
 * Li-ion 3.6V battery
