@@ -1,8 +1,8 @@
 # Overview
 
-DomAlgo is a complete home automation system useful to interact and schedule appliances, providing software and elements for hardware production.
+DomAlgo is a complete home automation system useful to interact and schedule appliances, that can help people to use more efficiently energy and give at their house an intelligence to perform some daily tasks, collect informations, monitoring.
+Is open source and open hardware project  providing software and elements for parts production.
 
-DomAlgo is open source and open hardware project that can help people to spend more efficiency electricity power and to give at our house an intelligence to perform some daily tasks.
 
 
 ## Synapsis main board
