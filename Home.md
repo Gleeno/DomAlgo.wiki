@@ -3,7 +3,10 @@
 DomAlgo is a complete home automation system useful to interact and schedule appliances, that can help people to use more efficiently energy and give at their house an intelligence to perform some daily tasks, collect informations, monitoring.
 Is open source and open hardware project  providing software and elements for parts production.
 
+The bundle provide a low power consumption server that comunicate with Synapsis sensors and connected with external world by a router.
+This Wiki pages explain architectural and design choices, a complete installation guide for OS and softwares, suggestion about parts realizzation.
 
+Here some pictures of GUI and hardware components...
 
 ## Synapsis main board
 
