@@ -9,7 +9,7 @@ DomAlgo is open source and open hardware project that can help people to spend m
 
 ![Synapsis main board V0.1](http://www.gleeno.com/IMG/Synapsis01.PNG)
 
-##Licence and versioning
+##Licence and versions
 
 DomAlgo is under General Public Licence v3 (GPLv3).
 
