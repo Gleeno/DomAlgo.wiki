@@ -2,7 +2,7 @@
 [[Overview|home]]
 
 [[Hardware|hardware#hardware]]
-* [[Server|hardware#server-device]]
-* [[Client|hardware#client-devices]]
-* [[Router|hardware#router]]
+* [[Server|server]]
+* [[Client|client]]
+* [[Router|router]]
 * [[Synapsis module|synapsis-modules]]
