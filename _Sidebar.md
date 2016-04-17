@@ -1,5 +1,5 @@
 # Summary
-[General info](https://github.com/Gleeno/DomAlgo/wiki/Home)
+[[Overview|home]]
 
 [[Hardware|hardware#hardware]]
 * [[Server|hardware#server-device]]
