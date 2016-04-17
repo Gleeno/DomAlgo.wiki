@@ -5,4 +5,4 @@
 * [[Server|server]]
 * [[Client|client]]
 * [[Router|router]]
-* [[Synapsis module|synapsis-modules]]
+* [[Synapsis modules|synapsis-modules]]
