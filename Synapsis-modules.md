@@ -13,6 +13,20 @@ All modules are composed by a main board,a secondary board that change according
 * Power: 3.7V Li-Ion battery
 * WiFi: 802.11 b/g/n
 
+### Features
+* Self voltage and current monitor.
+
+*** Components
+* MCP73831 - Li-Ion battery charger controller
+  * Voltage op: from 3.75 to 6 V, 7V max
+  * Output Voltage: min 4.168V - typ 4.2V - max 4.232V
+  * Temperature range: -40 + 125 °C
+* AP1117 - Adjustable linear voltage reguator
+  * VIn: from 0.3V to 18V
+  * VOut: 5V 1A max
+  * VRef: 1.25V
+  * Dropout: 1.4V max
+
 Rendering   Scheme   Gerber
 
 
