@@ -16,7 +16,7 @@ All modules are composed by a main board,a secondary board that change according
 ### Features
 * Self voltage and current monitor.
 
-*** Components
+### Components
 * MCP73831 - Li-Ion battery charger controller
   * Voltage op: from 3.75 to 6 V, 7V max
   * Output Voltage: min 4.168V - typ 4.2V - max 4.232V
