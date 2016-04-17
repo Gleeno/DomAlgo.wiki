@@ -5,4 +5,4 @@
 * [[Server|hardware#server-device]]
 * [[Client|hardware#client-devices]]
 * [[Router|hardware#router]]
-* [[Synapsis modules|hardware#synapsis-module]]
+* [[Synapsis module|hardware#synapsis-module]]
