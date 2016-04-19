@@ -15,6 +15,7 @@ All modules are composed by a main board,a secondary board that change according
 
 ### Features
 * Self voltage and current monitor.
+* Deploy all services for I/O
 
 ### Components
 * MCP73831 - Li-Ion battery charger controller
@@ -26,8 +27,11 @@ All modules are composed by a main board,a secondary board that change according
   * VOut: 5V 1A max
   * VRef: 1.25V
   * Dropout: 1.4V max
-
+* ESP8266 - WiFi Board
+* Atmel AtMega328P-AU - Microcontroller
 Rendering   Scheme   Gerber
+
+
 
 
  
