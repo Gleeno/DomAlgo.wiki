@@ -1,7 +1,7 @@
 # Summary
 [[Overview|home]]
 * [[Pictures|home#pictures]]
-* [[ License & Disclaimer|home#license-disclaimer]]
+* [[ License & Disclaimer|home#license-and-disclaimer]]
 
 [[Hardware|hardware#hardware]]
 * [[Server|server]]
